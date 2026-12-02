@@ -1,0 +1,8 @@
+# Halaman utama = website pelanggan (index.php). Website admin = admin.php
+DirectoryIndex index.php
+Options -Indexes
+
+# File database tidak boleh diunduh dari browser
+<FilesMatch "\.(sql|txt)$">
+  Require all denied
+</FilesMatch>
