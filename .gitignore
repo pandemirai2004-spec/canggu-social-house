@@ -1,0 +1,6 @@
+*.zip
+cgi-bin/
+.well-known/
+.user.ini
+error_log
+*.log
